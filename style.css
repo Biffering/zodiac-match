@@ -1,0 +1,9 @@
+:root { color-scheme: dark; }
+body { margin: 0; background: #050505; color: #f2f2f2; font: 17px/1.6 -apple-system, system-ui, sans-serif; }
+main { max-width: 640px; margin: 0 auto; padding: 56px 24px 80px; }
+h1 { font-family: ui-serif, Georgia, serif; font-size: 40px; margin: 0 0 4px; }
+h2 { color: #dbb56b; font-size: 14px; letter-spacing: .15em; text-transform: uppercase; margin: 40px 0 8px; }
+.tag { color: #dbb56b; letter-spacing: .2em; text-transform: uppercase; font-size: 13px; font-weight: 600; }
+a { color: #dbb56b; }
+p, li { color: #cfcfcf; }
+footer { margin-top: 56px; color: #8a8a8a; font-size: 14px; }
