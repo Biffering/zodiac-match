@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How compatible are you? · Zodiac Match</title>
+<meta name="description" content="A friend wants to see how your signs match on Zodiac Match.">
+<meta property="og:title" content="How compatible are you?">
+<meta property="og:description" content="A friend wants to see how your signs match on Zodiac Match.">
+<meta name="apple-itunes-app" content="app-id=6842232837">
+<link rel="stylesheet" href="../style.css">
+<style>
+  .center { text-align: center; }
+  .btn { display: block; text-align: center; text-decoration: none; padding: 16px; border-radius: 999px;
+         font-weight: 600; margin-top: 24px; background: #dbb56b; color: #111; }
+</style>
+</head>
+<body>
+<main class="center">
+  <!-- People with the app never see this page: the link opens the app directly (Universal Links).
+       Everyone else is sent to the App Store. -->
+  <p class="tag">Zodiac Match</p>
+  <h1 id="title">How compatible are you?</h1>
+  <p id="intro">Get Zodiac Match to see how your signs match.</p>
+  <a class="btn" id="store" href="https://apps.apple.com/app/id6842232837">Get Zodiac Match</a>
+  <p><small>After installing, tap the link again and it opens right in the app.</small></p>
+  <footer><a href="../privacy.html">Privacy</a></footer>
+</main>
+<script>
+  const STORE = "https://apps.apple.com/app/id6842232837";
+  const params = new URLSearchParams(location.search);
+  const raw = (params.get("n") || "").replace(/[\u0000-\u001F\u007F-\u009F]/g, "").trim();
+  const name = Array.from(raw).slice(0, 20).join("");
+  if (name) {
+    document.getElementById("title").textContent = name + " wants to compare signs";
+  }
+  // Go straight to the App Store; the page above stays as a fallback.
+  location.replace(STORE);
+</script>
+</body>
+</html>
